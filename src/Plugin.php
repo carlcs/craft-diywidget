@@ -45,7 +45,7 @@ class Plugin extends \craft\base\Plugin
 
         Event::on(Dashboard::class, Dashboard::EVENT_REGISTER_WIDGET_TYPES, function (RegisterComponentTypesEvent $event) {
             foreach ($this->getWidgets()->getAllWidgets() as $widget) {
-                $event->types[] = "\\carlcs\\diywidget\\widgets\\$widget[className]";
+                $event->types[] = "carlcs\\diywidget\\widgets\\$widget[className]";
             }
         });
 

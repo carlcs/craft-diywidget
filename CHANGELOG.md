@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.1.2 - 2026-12-08
+
+### Fixed
+- Fixed a bug where widgets weren’t showing up on the dashboard on Craft 5.12.2 and later. ([#16](https://github.com/carlcs/craft-diywidget/issues/16))
+
 ## 4.1.1 - 2024-10-25
 
 ### Fixed
